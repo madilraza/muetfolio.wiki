@@ -1,0 +1,2 @@
+# Welcome to the muetfolio wiki!
+Muetfolio is a Github pages , Netlify CMS react, Gatsbyjs based web portfolio project initiative for The MUETins and tech geeks developer business associate, learner, experts, economists, accountants, and other social media, print media influencers to have a web-based portfolio website fully functional and working with all details customizations very easily with CI/CD and git.  
